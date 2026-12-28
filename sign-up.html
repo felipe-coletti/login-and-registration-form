@@ -1,36 +1,36 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="en">
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<title>Cadastrar-se</title>
+		<title>Sign Up</title>
 		<link rel="stylesheet" href="css/style.css" />
 	</head>
 	<body>
 		<main id="main">
 			<div id="container">
-				<h1 id="title">Cadastrar-se</h1>
+				<h1 id="title">Sign Up</h1>
 				<form id="form">
 					<label class="label">
-						Nome de usuário
-						<input type="text" id="displayname-input" class="input" required />
+						Display Name
+						<input type="text" id="displayname-input" class="input" name="displayname" required />
 					</label>
 					<label class="label">
 						E-mail
-						<input type="email" id="email-input" class="input" required />
+						<input type="email" id="email-input" class="input" name="email" autocomplete="email" required />
 					</label>
 					<label class="label">
-						Senha
-						<input type="password" id="password-input" class="input" required />
+						Password
+						<input type="password" id="password-input" class="input" name="password" autocomplete="new-password" required />
 					</label>
 					<p class="paragraph">
-						Ao se cadastrar, você concorda com nossos <a class="link" href="">Termos de uso</a> e nossa
-						<a class="link" href="">Política de privacidade</a>, incluindo o
-						<a class="link" href="">Uso de Cookies</a>.
+						By signing up, you agree to our <a class="link" href="">Terms of Service</a> and our
+						<a class="link" href="">Privacy Policy</a>, including the
+						<a class="link" href="">Use of Cookies</a>.
 					</p>
-					<button type="submit" id="primary-button">Cadastrar-se</button>
+					<button type="submit" id="primary-button">Sign Up</button>
 				</form>
-				<p class="paragraph">Já tem uma conta? <a class="link" href="index.html">Entre</a></p>
+				<p class="paragraph">Already have an account? <a class="link" href="index.html">Sign In</a></p>
 			</div>
 		</main>
 	</body>

@@ -1,30 +1,30 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="en">
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<title>Entrar</title>
+		<title>Sign In</title>
 		<link rel="stylesheet" href="css/style.css" />
 	</head>
 	<body>
 		<main id="main">
 			<div id="container">
 				<div id="title-area">
-					<h1 id="title">Entrar</h1>
+					<h1 id="title">Sign In</h1>
 				</div>
 				<form id="form">
 					<label class="label">
 						E-mail
-						<input type="email" id="email-input" class="input" required />
+						<input type="email" id="email-input" class="input" name="email" autocomplete="email" required />
 					</label>
 					<label class="label">
-						Senha
-						<input type="password" id="password-input" class="input" required />
+						Password
+						<input type="password" id="password-input" class="input" name="password" autocomplete="current-password" required />
 					</label>
-					<a class="link" href="reset-password.html">Esqueceu a senha?</a>
-					<button type="submit" id="primary-button">Entrar</button>
+					<a class="link" href="reset-password.html">Forgot your password?</a>
+					<button type="submit" id="primary-button">Sign In</button>
 				</form>
-				<p class="paragraph">Não tem uma conta? <a class="link" href="sign-up.html">Cadastre-se</a></p>
+				<p class="paragraph">Don't have an account? <a class="link" href="sign-up.html">Sign Up</a></p>
 			</div>
 		</main>
 	</body>
